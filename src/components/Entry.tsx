@@ -3,7 +3,7 @@ type EntryProps = {
   href?: string;
   subtitle?: string;
   period?: string;
-  description: string;
+  description?: string;
   meta?: string;
 };
 
@@ -27,7 +27,7 @@ export function Entry({ title, href, subtitle, period, description, meta }: Entr
           {subtitle}{subtitle && period ? ' · ' : ''}{period}
         </p>
       )}
-      <p className="max-w-2xl font-experience text-base leading-7 text-ink md:text-lg md:leading-8">{description}</p>
+      {description && <p className="max-w-2xl font-experience text-base leading-7 text-ink md:text-lg md:leading-8">{description}</p>}
       {meta && <p className="mt-2 font-mono text-xs uppercase tracking-wide text-inkDark md:text-sm">{meta}</p>}
     </article>
   );
