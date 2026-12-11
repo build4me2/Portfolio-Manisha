@@ -26,7 +26,7 @@ function App() {
     <div className="min-h-screen bg-paper text-ink">
       <Nav />
 
-      <main className="mx-auto max-w-7xl px-6 pb-20 pt-8 md:px-10 lg:px-12">
+      <main className="mx-auto max-w-7xl px-6 pb-6 pt-8 md:px-10 lg:px-12">
         <section>
           <h1 className="font-title text-[clamp(2rem,6vw,4.5rem)] font-normal uppercase leading-tight tracking-tight text-ink lg:whitespace-nowrap">
             <DecodingText text="Manisha Chand" delay={100} />
@@ -53,7 +53,7 @@ function App() {
                 />
               ))}
             </div>
-            <section id="open-source" className="mt-16 scroll-mt-32 md:scroll-mt-24">
+            <section id="open-source" className="mt-[46px] scroll-mt-32 md:scroll-mt-24">
               <SectionHeading delay={100}>Open Source</SectionHeading>
               <div className="reveal-content space-y-6" style={{ animationDelay: '100ms' }}>
                 {openSource.map((item) => (
