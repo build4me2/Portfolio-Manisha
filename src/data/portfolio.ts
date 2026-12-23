@@ -12,10 +12,10 @@ export const experience = [
   {
     organization: 'AUTONOME RESEARCH LABS',
     href: 'https://autonomeresearch.com/',
-    role: 'Research Lead',
+    role: 'Member & Co-founder',
     period: '2026',
     description:
-      'Research collective focused on OSS and products geared towards self-governance.',
+      'Research group working in the interest of enabling self-governance.',
   },
   {
     organization: 'RJLF LLP',
