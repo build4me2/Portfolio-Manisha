@@ -13,7 +13,7 @@ export const experience = [
     organization: 'AUTONOME RESEARCH LABS',
     href: 'https://autonomeresearch.com/',
     role: 'Research Lead',
-    period: '2025 – PRESENT',
+    period: '2026',
     description:
       'Research collective focused on OSS and products geared towards self-governance.',
   },
@@ -50,6 +50,11 @@ export const openSource = [
 ];
 
 export const projects = [
+  {
+    title: 'DSV4 Spark 1M',
+    href: 'https://github.com/autonome-research/dsv4-spark-1m',
+    meta: 'PYTHON · VLLM · 1M-TOKEN CONTEXT',
+  },
   {
     title: 'FourCastNet 3 Finetune',
     href: 'https://github.com/build4me2/fourcastnet3-finetune',
