@@ -21,7 +21,7 @@ export const experience = [
     organization: 'RJLF LLP',
     href: 'https://www.reichmanjorgensen.com/',
     role: 'Member of Technical Staff',
-    period: 'JUN 2025 – PRESENT',
+    period: 'JUN 2025 – AUG 2026',
     description:
       'Full stack development, DevOps, and enterprise automation for legal work.',
   },
@@ -85,4 +85,9 @@ export const projects = [
     href: 'https://github.com/build4me2/Police-Dispatch-Analytics',
     meta: 'C · POSIX THREADS · OS',
   },
+];
+
+export const about = [
+  "I'm interested in the places where a good idea runs into a hard limit: a memory budget, a power envelope, a trust boundary. I like asking what a system costs before asking what it can do.",
+  'Most of the interesting work happens in the layer between the idea and the machine: the compiler, the kernel, the protocol. Those abstractions decide whether a system can be shared, or whether only the people who can afford it get to use it.',
 ];

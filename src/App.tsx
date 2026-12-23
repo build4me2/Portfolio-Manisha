@@ -5,7 +5,7 @@ import { Entry } from './components/Entry';
 import { Nav } from './components/Nav';
 import { ProjectCard } from './components/ProjectCard';
 import { SectionHeading } from './components/SectionHeading';
-import { email, experience, openSource, projects } from './data/portfolio';
+import { about, email, experience, openSource, projects } from './data/portfolio';
 
 function App() {
   useLayoutEffect(() => {
@@ -63,12 +63,21 @@ function App() {
             </section>
           </div>
 
-          <div id="projects" className="scroll-mt-32 md:scroll-mt-24">
-            <SectionHeading delay={100}>Projects</SectionHeading>
-            <div className="reveal-content" style={{ animationDelay: '100ms' }}>
-              {projects.map((project) => (
-                <ProjectCard key={project.title} {...project} />
+          <div>
+            <div className="reveal-content mb-10 space-y-4" style={{ animationDelay: '100ms' }}>
+              {about.map((paragraph) => (
+                <p key={paragraph} className="max-w-2xl font-experience text-base leading-7 text-ink md:text-lg md:leading-8">
+                  {paragraph}
+                </p>
               ))}
+            </div>
+            <div id="projects" className="scroll-mt-32 md:scroll-mt-24">
+              <SectionHeading delay={100}>Projects</SectionHeading>
+              <div className="reveal-content" style={{ animationDelay: '100ms' }}>
+                {projects.map((project) => (
+                  <ProjectCard key={project.title} {...project} />
+                ))}
+              </div>
             </div>
           </div>
         </section>
